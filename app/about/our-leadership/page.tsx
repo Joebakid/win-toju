@@ -26,20 +26,20 @@ const practicePillars = [
   { title: "Corporate Governance", desc: "Maintaining appropriate documentation, compliance and institutional processes.", icon: FaScaleBalanced },
 ];
 
-function TeamImage({ member, heightClass }: { member: TeamMember; heightClass: string }) {
+function TeamImage({ member, aspectClass }: { member: TeamMember; aspectClass: string }) {
   const [imgError, setImgError] = React.useState(false);
 
   return (
-    <div className={`relative w-full ${heightClass} bg-slate-900 overflow-hidden flex items-center justify-center p-3`}>
+    <div className={`relative w-full ${aspectClass} bg-slate-100 overflow-hidden`}>
       {member.image && !imgError ? (
         <Image
           src={member.image}
           alt={`${member.name} - ${member.role}`}
           fill
           unoptimized
-          sizes="(max-width: 1024px) 100vw, 50vw"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           onError={() => setImgError(true)}
-          className="object-contain transition-transform duration-500 group-hover:scale-105"
+          className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
         />
       ) : (
         <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-slate-900 via-slate-800 to-corporate-navy text-white/30 text-6xl font-black select-none">
@@ -100,11 +100,11 @@ export default function LeadershipPage() {
         <div className="space-y-8">
           {/* FEATURED CEO ROW */}
           {ceo && (
-            <div className="comp-anim bg-slate-50 rounded-2xl border border-slate-200 shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12 hover:border-corporate-red transition-all duration-300">
-              <div className="lg:col-span-5 h-[360px] lg:h-auto">
-                <TeamImage member={ceo} heightClass="h-full" />
+            <div className="comp-anim group bg-slate-50 rounded-2xl border border-slate-200 shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12 hover:border-corporate-red transition-all duration-300">
+              <div className="lg:col-span-4">
+                <TeamImage member={ceo} aspectClass="aspect-[4/5] lg:h-full" />
               </div>
-              <div className="lg:col-span-7 p-8 md:p-12 flex flex-col justify-between space-y-6">
+              <div className="lg:col-span-8 p-8 md:p-12 flex flex-col justify-between space-y-6">
                 <div className="space-y-3">
                   <span className="text-corporate-red font-bold text-xs uppercase tracking-wider block">
                     {ceo.role}
@@ -130,13 +130,13 @@ export default function LeadershipPage() {
           )}
 
           {/* EXECUTIVE MEMBERS GRID */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {executives.map((member) => (
               <div
                 key={member.slug}
                 className="comp-anim bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between hover:border-corporate-red transition-all duration-300 group"
               >
-                <TeamImage member={member} heightClass="h-72" />
+                <TeamImage member={member} aspectClass="aspect-[4/5]" />
 
                 <div className="p-6 md:p-8 flex flex-col justify-between flex-grow space-y-4">
                   <div className="space-y-2">

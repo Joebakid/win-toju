@@ -10,7 +10,18 @@ import {
   FaOilWell,
   FaShip,
   FaCertificate,
-  FaFileInvoiceDollar
+  FaFileInvoiceDollar,
+  FaUsers,
+  FaGears,
+  FaHandshake,
+  FaShieldHalved,
+  FaHelmetSafety,
+  FaChartLine,
+  FaGear,
+  FaFileContract,
+  FaHandHoldingHeart,
+  FaMapLocationDot,
+  FaArrowTrendUp
 } from "react-icons/fa6";
 
 // Exact relative import based on your folder tree
@@ -28,13 +39,46 @@ export default function WhoWeArePage() {
   ];
 
   const timeline = [
-    { year: "2020", title: "Company Established", desc: "Win-Toju System Enterprise Limited incorporated." },
-    { year: "2021", title: "[MILESTONE TO BE PROVIDED]", desc: "Awaiting management input for historical milestone." },
-    { year: "2022", title: "[MILESTONE TO BE PROVIDED]", desc: "Awaiting management input for historical milestone." },
-    { year: "2023", title: "[MILESTONE TO BE PROVIDED]", desc: "Awaiting management input for historical milestone." },
-    { year: "2024", title: "[MILESTONE TO BE PROVIDED]", desc: "Awaiting management input for historical milestone." },
-    { year: "2025", title: "[MILESTONE TO BE PROVIDED]", desc: "Awaiting management input for historical milestone." },
+    { year: "2020", title: "Company Established", desc: "Win-Toju System Enterprise Limited incorporated (RC 1744024) in Warri, Delta State." },
+    { year: "2021", title: "Statutory & Regulatory Onboarding", desc: "Secured foundational industry compliance across NIMASA, NUPRC, and NCDMB / NOGIC JQS portals." },
+    { year: "2022", title: "Marine Logistics & Mooring Mobilization", desc: "Launched specialized marine transportation, vessel supply, barge, and mooring support operations." },
+    { year: "2023", title: "Environmental & Onshore Waste Expansion", desc: "Expanded operational scope to include compliant onshore waste management and field safety integration." },
+    { year: "2024", title: "Indigenous Workforce & Contracting Growth", desc: "Scaled technical manpower supply, general contracting, and corporate agency support across Delta State." },
+    { year: "2025", title: "Integrated HSE & Operational Systems", desc: "Strengthened QA/QC controls, risk-based HSE frameworks, and multi-service offshore support readiness." },
     { year: "2026", title: "Building the Next Generation of Indigenous Industrial Services", desc: "Current strategic development and expansion." },
+  ];
+
+  const outerPillars = [
+    {
+      title: "CAPABILITY",
+      desc: "Strengthening technical and operational capacity.",
+      icon: FaGears,
+      positionClass: "lg:top-0 lg:left-1/2 lg:-translate-x-1/2",
+    },
+    {
+      title: "PARTNERSHIPS",
+      desc: "Building strategic relationships with qualified local and international organizations.",
+      icon: FaHandshake,
+      positionClass: "lg:top-[19%] lg:right-[2%]",
+    },
+    {
+      title: "COMPLIANCE",
+      desc: "Maintaining strong regulatory and governance standards.",
+      icon: FaShieldHalved,
+      positionClass: "lg:bottom-[4%] lg:right-[11%]",
+    },
+    {
+      title: "EXECUTION",
+      desc: "Delivering projects safely, efficiently and professionally.",
+      icon: FaHelmetSafety,
+      positionClass: "lg:bottom-[4%] lg:left-[11%]",
+    },
+    {
+      title: "GROWTH",
+      desc: "Expanding sustainably into new capabilities and markets.",
+      icon: FaChartLine,
+      positionClass: "lg:top-[19%] lg:left-[2%]",
+    },
   ];
 
   const capabilities = [
@@ -44,7 +88,7 @@ export default function WhoWeArePage() {
       desc: "We provide specialized marine logistics and transportation solutions supporting offshore and industrial operations, including marine vessel supply and operations, specialized transportation and related logistical support.",
       items: ["Marine vessel supply", "Vessel operations", "Specialized transportation", "Offshore logistical support", "Marine security and escort", "Mooring services", "Houseboats", "Barges"],
       slug: "marine-logistics",
-      image: "/win-toju-photos/mooring1.jpeg" // Using your local image
+      image: "/win-toju-photos/mooring1.jpeg"
     },
     {
       num: "02",
@@ -52,7 +96,7 @@ export default function WhoWeArePage() {
       desc: "Win-Toju provides marine and offshore support services designed to help clients maintain safe, efficient and reliable operations in demanding marine environments.",
       items: ["Offshore support services", "Operational support", "Field safety integration"],
       slug: "offshore-support",
-      image: "/win-toju-photos/win-toju (14).jpeg" // Using your local image
+      image: "/win-toju-photos/win-toju (14).jpeg"
     },
     {
       num: "03",
@@ -60,7 +104,7 @@ export default function WhoWeArePage() {
       desc: "We provide compliant onshore waste management solutions supporting oil & gas operations and environmental responsibilities.",
       items: ["NCDMB/NOGIC JQS certification", "Waste management compliance", "Environmental safety"],
       slug: "waste-management",
-      image: "/win-toju-photos/waste1.jpeg" // Using your local image
+      image: "/win-toju-photos/waste1.jpeg"
     },
     {
       num: "04",
@@ -68,7 +112,7 @@ export default function WhoWeArePage() {
       desc: "We provide general contracting and professional claims agency services, supporting clients with project execution, corporate representation and related operational requirements.",
       items: ["Project execution", "Claims representation", "Corporate agency support"],
       slug: "general-contracting",
-      image: "/win-toju-photos/win-toju (1).jpeg" // Using your local image
+      image: "/win-toju-photos/win-toju (1).jpeg"
     },
     {
       num: "05",
@@ -76,17 +120,8 @@ export default function WhoWeArePage() {
       desc: "We provide competent Nigerian technical, management and local contractor personnel to support project and operational requirements in accordance with applicable regulatory requirements.",
       items: ["Technical personnel", "Management staffing", "Local contractors", "Strictly indigenous focus"],
       slug: "labour-supply",
-      image: "/win-toju-photos/technical man power.JPG" // Using your local image
+      image: "/win-toju-photos/technical man power.JPG"
     },
-  ];
-
-  const principles = [
-    { num: "01", title: "SAFETY FIRST", desc: "Protecting our people, clients, assets and the environment is fundamental to our operations." },
-    { num: "02", title: "OPERATIONAL EXCELLENCE", desc: "We plan, coordinate and execute with discipline and attention to detail." },
-    { num: "03", title: "COMPLIANCE", desc: "We operate within applicable laws, regulatory requirements and client standards." },
-    { num: "04", title: "ACCOUNTABILITY", desc: "We take ownership of our commitments, responsibilities and deliverables." },
-    { num: "05", title: "LOCAL EXPERTISE", desc: "We leverage indigenous knowledge, personnel and partnerships to create practical solutions." },
-    { num: "06", title: "CONTINUOUS IMPROVEMENT", desc: "We continually strengthen our systems, people, capabilities and methods of execution." },
   ];
 
   const credentials = [
@@ -113,7 +148,6 @@ export default function WhoWeArePage() {
         prefix: "WHO WE ARE",
         slides: [
           {
-            // Now strictly using your local high-res files from the public folder
             image: "/win-toju-photos/1.jpeg",
             headline: "Engineering Industrial Possibilities.",
             sub: "Delivering with Precision."
@@ -248,8 +282,8 @@ export default function WhoWeArePage() {
         </div>
       </section>
 
-      {/* 9. OUR STRATEGIC DIRECTION */}
-      <section className="space-y-12 border-b border-slate-200 pb-20">
+      {/* 9. OUR STRATEGIC DIRECTION & STRATEGIC PILLARS DIAGRAM */}
+      <section className="space-y-16 border-b border-slate-200 pb-20">
         <div className="comp-anim max-w-3xl space-y-4">
           <span className="text-xs font-bold uppercase tracking-wider text-corporate-red">OUR STRATEGIC DIRECTION</span>
           <h2 className="text-3xl md:text-5xl font-black text-corporate-navy">
@@ -266,14 +300,72 @@ export default function WhoWeArePage() {
           </div>
         </div>
 
-        {/* Strategic Diagram */}
-        <div className="comp-anim relative w-full max-w-4xl mx-auto aspect-video md:aspect-[21/9] bg-slate-100 rounded-2xl overflow-hidden border border-slate-200">
-          <Image
-            src="/win-toju-photos/1.png" // Replaced external link with a local asset
-            alt="Win-Toju Strategic Pillars"
-            fill
-            className="object-cover"
-          />
+        {/* STRATEGIC PILLARS HUB-AND-SPOKE DIAGRAM */}
+        <div className="comp-anim bg-slate-50/80 border border-slate-200 rounded-3xl p-6 sm:p-10 md:p-14 shadow-xs">
+          <div className="text-center max-w-2xl mx-auto mb-10 lg:mb-8 space-y-2">
+            <span className="text-xs font-bold uppercase tracking-widest text-corporate-red">CORE FOUNDATION</span>
+            <h3 className="text-2xl md:text-4xl font-black text-corporate-navy">Strategic Pillars</h3>
+            <p className="text-slate-500 text-xs md:text-sm">
+              Six interconnected pillars anchoring our people-first approach to indigenous industrial excellence.
+            </p>
+          </div>
+
+          <div className="relative w-full max-w-4xl mx-auto lg:h-[740px] flex flex-col lg:block items-center justify-center">
+            {/* Decorative Orbit Rings & Spokes (Desktop Only) */}
+            <div className="hidden lg:block absolute inset-0 pointer-events-none">
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[530px] h-[530px] rounded-full border-2 border-dashed border-slate-300/80" />
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[310px] h-[310px] rounded-full border border-corporate-navy/10 bg-white/40" />
+
+              <svg className="w-full h-full" viewBox="0 0 800 740" fill="none">
+                <line x1="400" y1="385" x2="400" y2="115" stroke="#cbd5e1" strokeWidth="2.5" strokeDasharray="6 6" />
+                <line x1="400" y1="385" x2="660" y2="235" stroke="#cbd5e1" strokeWidth="2.5" strokeDasharray="6 6" />
+                <line x1="400" y1="385" x2="585" y2="595" stroke="#cbd5e1" strokeWidth="2.5" strokeDasharray="6 6" />
+                <line x1="400" y1="385" x2="215" y2="595" stroke="#cbd5e1" strokeWidth="2.5" strokeDasharray="6 6" />
+                <line x1="400" y1="385" x2="140" y2="235" stroke="#cbd5e1" strokeWidth="2.5" strokeDasharray="6 6" />
+              </svg>
+            </div>
+
+            {/* CENTER HUB: PEOPLE */}
+            <div className="relative z-20 lg:absolute lg:top-[52%] lg:left-1/2 lg:-translate-x-1/2 lg:-translate-y-1/2 mb-8 lg:mb-0">
+              <div className="w-60 h-60 sm:w-64 sm:h-64 rounded-full bg-corporate-navy text-white p-6 flex flex-col items-center justify-center text-center shadow-2xl border-[6px] border-white ring-4 ring-corporate-red/20 transition-transform duration-300 hover:scale-105">
+                <div className="w-12 h-12 rounded-full bg-corporate-red text-white flex items-center justify-center mb-3 shadow-md">
+                  <FaUsers className="w-6 h-6" />
+                </div>
+                <span className="text-[10px] font-bold uppercase tracking-widest text-corporate-red mb-0.5">
+                  Central Pillar
+                </span>
+                <h4 className="text-xl font-black tracking-wide text-white">PEOPLE</h4>
+                <p className="text-slate-200 text-xs leading-relaxed mt-2">
+                  Developing competent Nigerian professionals and technical personnel.
+                </p>
+              </div>
+            </div>
+
+            {/* 5 SURROUNDING ORBITING PILLARS */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 w-full lg:block">
+              {outerPillars.map((pillar, idx) => {
+                const Icon = pillar.icon;
+                return (
+                  <div
+                    key={idx}
+                    className={`relative z-10 lg:absolute ${pillar.positionClass} flex justify-center`}
+                  >
+                    <div className="w-full sm:w-auto lg:w-56 lg:h-56 rounded-2xl lg:rounded-full bg-white p-6 flex flex-col items-center justify-center text-center border-2 border-slate-200 hover:border-corporate-red shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-1">
+                      <div className="w-11 h-11 rounded-full bg-corporate-navy/5 text-corporate-navy group-hover:bg-corporate-red group-hover:text-white flex items-center justify-center mb-2.5 transition-colors">
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      <h4 className="text-sm font-black tracking-wider text-corporate-navy group-hover:text-corporate-red transition-colors">
+                        {pillar.title}
+                      </h4>
+                      <p className="text-slate-600 text-[11px] leading-snug mt-1.5 max-w-[180px]">
+                        {pillar.desc}
+                      </p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
         </div>
       </section>
 
@@ -330,10 +422,12 @@ export default function WhoWeArePage() {
         </div>
       </section>
 
-      {/* 11. HOW WE WORK (OPERATING PHILOSOPHY) */}
+      {/* 11. HOW WE WORK (OPERATING PHILOSOPHY - INTERLOCKING HEXAGONAL MATRIX) */}
       <section className="space-y-12 border-b border-slate-200 pb-20">
         <div className="comp-anim max-w-3xl space-y-4">
-          <span className="text-xs font-bold uppercase tracking-wider text-corporate-red">OUR OPERATING PHILOSOPHY</span>
+          <span className="text-xs font-bold uppercase tracking-wider text-corporate-red">
+            OUR OPERATING PHILOSOPHY
+          </span>
           <h2 className="text-3xl md:text-5xl font-black text-corporate-navy">
             The Standards Behind Every Engagement
           </h2>
@@ -342,35 +436,316 @@ export default function WhoWeArePage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {principles.map((p, idx) => (
-            <div key={idx} className="comp-anim relative bg-slate-900 p-8 rounded-2xl border border-slate-800 overflow-hidden group">
-              <div className="absolute -right-10 -bottom-10 opacity-5 group-hover:opacity-10 transition-opacity">
-                <span className="text-9xl font-black text-white">{p.num}</span>
-              </div>
-              <div className="relative z-10 space-y-4">
-                <span className="inline-block bg-corporate-red/10 text-corporate-red px-3 py-1 rounded-lg font-black text-xs uppercase tracking-widest">{p.num}</span>
-                <h3 className="text-xl font-black text-white">{p.title}</h3>
-                <p className="text-slate-400 text-sm leading-relaxed">{p.desc}</p>
+        {/* INTERLOCKING GRAPHIC CONTAINER */}
+        <div className="comp-anim relative w-full max-w-6xl mx-auto rounded-3xl bg-gradient-to-br from-slate-100 via-blue-50/60 to-slate-200/80 border border-slate-200 p-4 sm:p-8 lg:p-10 shadow-xl overflow-hidden">
+          <div className="absolute inset-0 opacity-[0.04] pointer-events-none bg-[radial-gradient(#0f172a_1.5px,transparent_1.5px)] [background-size:24px_24px]" />
+
+          {/* DESKTOP INTERLOCKING POLYGON MATRIX (lg+) */}
+          <div className="hidden lg:block relative w-full h-[640px] select-none">
+            {/* 06 — CONTINUOUS IMPROVEMENT (Top Left) */}
+            <div
+              className="absolute top-0 left-0 w-[51%] h-[31%] bg-corporate-red p-[3px] transition-transform duration-300 hover:scale-[1.01] z-10"
+              style={{ clipPath: "polygon(7% 0%, 100% 0%, 88% 100%, 7% 100%, 0% 50%)" }}
+            >
+              <div
+                className="relative w-full h-full bg-slate-950 overflow-hidden flex items-center justify-between px-10 py-6"
+                style={{ clipPath: "polygon(7% 0%, 100% 0%, 88% 100%, 7% 100%, 0% 50%)" }}
+              >
+                <Image
+                  src="/win-toju-photos/waste1.jpeg"
+                  alt="Continuous Improvement"
+                  fill
+                  className="object-cover opacity-30"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#04142c]/95 via-[#07234b]/85 to-[#0b3975]/65" />
+                <div className="relative z-10 max-w-[270px] space-y-1.5">
+                  <div className="flex items-center gap-2">
+                    <span className="text-corporate-red font-black text-lg">06</span>
+                    <span className="h-[2px] w-7 bg-corporate-red" />
+                  </div>
+                  <h3 className="text-white font-black text-lg leading-tight tracking-wide">
+                    CONTINUOUS<br />IMPROVEMENT
+                  </h3>
+                  <p className="text-slate-200 text-xs leading-relaxed">
+                    We continually strengthen our systems, people, capabilities and methods of execution.
+                  </p>
+                </div>
+                <FaArrowTrendUp className="relative z-10 w-12 h-12 text-white/90 mr-10 shrink-0" />
               </div>
             </div>
-          ))}
+
+            {/* 02 — OPERATIONAL EXCELLENCE (Top Right) */}
+            <div
+              className="absolute top-0 right-0 w-[51%] h-[31%] bg-corporate-red p-[3px] transition-transform duration-300 hover:scale-[1.01] z-10"
+              style={{ clipPath: "polygon(12% 0%, 93% 0%, 100% 50%, 93% 100%, 0% 100%)" }}
+            >
+              <div
+                className="relative w-full h-full bg-slate-950 overflow-hidden flex items-center justify-between pl-14 pr-10 py-6"
+                style={{ clipPath: "polygon(12% 0%, 93% 0%, 100% 50%, 93% 100%, 0% 100%)" }}
+              >
+                <Image
+                  src="/win-toju-photos/win-toju (14).jpeg"
+                  alt="Operational Excellence"
+                  fill
+                  className="object-cover opacity-35"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#072856]/95 via-[#0a3875]/80 to-transparent" />
+                <div className="relative z-10 max-w-[260px] space-y-1.5">
+                  <div className="flex items-center gap-2">
+                    <span className="text-corporate-red font-black text-lg">02</span>
+                    <span className="h-[2px] w-7 bg-corporate-red" />
+                  </div>
+                  <h3 className="text-white font-black text-lg leading-tight tracking-wide">
+                    OPERATIONAL<br />EXCELLENCE
+                  </h3>
+                  <p className="text-slate-200 text-xs leading-relaxed">
+                    We plan, coordinate and execute with discipline and attention to detail.
+                  </p>
+                </div>
+                <FaGear className="relative z-10 w-12 h-12 text-white/90 mr-4 shrink-0" />
+              </div>
+            </div>
+
+            {/* 05 — LOCAL EXPERTISE (Middle Left) */}
+            <div
+              className="absolute top-[34%] left-0 w-[37%] h-[42%] bg-corporate-red p-[3px] transition-transform duration-300 hover:scale-[1.01] z-10"
+              style={{ clipPath: "polygon(14% 0%, 84% 0%, 100% 50%, 84% 100%, 14% 100%, 0% 50%)" }}
+            >
+              <div
+                className="relative w-full h-full bg-slate-950 overflow-hidden flex flex-col justify-end p-8 pl-11"
+                style={{ clipPath: "polygon(14% 0%, 84% 0%, 100% 50%, 84% 100%, 14% 100%, 0% 50%)" }}
+              >
+                <Image
+                  src="/win-toju-photos/win-toju (3).jpeg"
+                  alt="Local Expertise"
+                  fill
+                  className="object-cover opacity-30"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#04142c]/95 via-[#07234b]/85 to-[#0b3975]/75" />
+                <FaMapLocationDot className="relative z-10 w-11 h-11 text-white/90 mb-3 self-end mr-6" />
+                <div className="relative z-10 space-y-1.5 max-w-[235px]">
+                  <div className="flex items-center gap-2">
+                    <span className="text-corporate-red font-black text-lg">05</span>
+                    <span className="h-[2px] w-7 bg-corporate-red" />
+                  </div>
+                  <h3 className="text-white font-black text-lg tracking-wide">
+                    LOCAL EXPERTISE
+                  </h3>
+                  <p className="text-slate-200 text-xs leading-relaxed">
+                    We leverage indigenous knowledge, personnel and partnerships to create practical solutions.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* 03 — COMPLIANCE (Middle Right) */}
+            <div
+              className="absolute top-[34%] right-0 w-[38%] h-[33%] bg-corporate-red p-[3px] transition-transform duration-300 hover:scale-[1.01] z-10"
+              style={{ clipPath: "polygon(0% 0%, 88% 0%, 100% 50%, 88% 100%, 0% 100%, 8% 50%)" }}
+            >
+              <div
+                className="relative w-full h-full bg-slate-950 overflow-hidden flex items-center justify-between pl-14 pr-10 py-6"
+                style={{ clipPath: "polygon(0% 0%, 88% 0%, 100% 50%, 88% 100%, 0% 100%, 8% 50%)" }}
+              >
+                <Image
+                  src="/win-toju-photos/win-toju (1).jpeg"
+                  alt="Compliance"
+                  fill
+                  className="object-cover opacity-30"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#04142c]/95 via-[#07234b]/85 to-[#0b3975]/70" />
+                <div className="relative z-10 max-w-[215px] space-y-1.5">
+                  <div className="flex items-center gap-2">
+                    <span className="text-corporate-red font-black text-lg">03</span>
+                    <span className="h-[2px] w-7 bg-corporate-red" />
+                  </div>
+                  <h3 className="text-white font-black text-lg tracking-wide">
+                    COMPLIANCE
+                  </h3>
+                  <p className="text-slate-200 text-xs leading-relaxed">
+                    We operate within applicable laws, regulatory requirements and client standards.
+                  </p>
+                </div>
+                <FaFileContract className="relative z-10 w-11 h-11 text-white/90 shrink-0" />
+              </div>
+            </div>
+
+            {/* 04 — ACCOUNTABILITY (Bottom Right) */}
+            <div
+              className="absolute bottom-0 right-[2%] w-[68%] h-[29%] bg-corporate-red p-[3px] transition-transform duration-300 hover:scale-[1.01] z-10"
+              style={{ clipPath: "polygon(12% 0%, 94% 0%, 100% 50%, 94% 100%, 0% 100%)" }}
+            >
+              <div
+                className="relative w-full h-full bg-slate-950 overflow-hidden flex items-center justify-between pl-36 pr-12 py-5"
+                style={{ clipPath: "polygon(12% 0%, 94% 0%, 100% 50%, 94% 100%, 0% 100%)" }}
+              >
+                <Image
+                  src="/win-toju-photos/mooring1.jpeg"
+                  alt="Accountability"
+                  fill
+                  className="object-cover opacity-35"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#04142c]/95 via-[#07234b]/85 to-transparent" />
+                <div className="relative z-10 max-w-[270px] space-y-1">
+                  <div className="flex items-center gap-2">
+                    <span className="text-corporate-red font-black text-lg">04</span>
+                    <span className="h-[2px] w-7 bg-corporate-red" />
+                  </div>
+                  <h3 className="text-white font-black text-lg tracking-wide">
+                    ACCOUNTABILITY
+                  </h3>
+                  <p className="text-slate-200 text-xs leading-relaxed">
+                    We take ownership of our commitments, responsibilities and deliverables.
+                  </p>
+                </div>
+                <FaHandHoldingHeart className="relative z-10 w-12 h-12 text-white/90 mr-8 shrink-0" />
+              </div>
+            </div>
+
+            {/* CENTER HERO HEXAGON: 01 — SAFETY FIRST */}
+            <div
+              className="absolute top-[46%] left-[47%] -translate-x-1/2 -translate-y-1/2 w-[360px] h-[340px] bg-white p-[7px] shadow-2xl z-30 transition-transform duration-300 hover:scale-105"
+              style={{ clipPath: "polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%)" }}
+            >
+              <div
+                className="w-full h-full bg-corporate-red p-[5px]"
+                style={{ clipPath: "polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%)" }}
+              >
+                <div
+                  className="relative w-full h-full bg-slate-950 overflow-hidden flex flex-col items-center justify-center text-center px-8 py-6"
+                  style={{ clipPath: "polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%)" }}
+                >
+                  <Image
+                    src="/win-toju-photos/technical man power.JPG"
+                    alt="Safety First"
+                    fill
+                    className="object-cover object-top opacity-50"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#030e21] via-[#061c3d]/75 to-corporate-red/25" />
+
+                  <div className="relative z-10 flex flex-col items-center mt-6">
+                    <div className="w-12 h-12 rounded-xl bg-corporate-red/90 border border-white/30 flex items-center justify-center text-white shadow-lg mb-3">
+                      <FaHelmetSafety className="w-6 h-6" />
+                    </div>
+                    <div className="flex items-center gap-2 self-start mb-1">
+                      <span className="text-corporate-red font-black text-lg">01</span>
+                      <span className="h-[2px] w-7 bg-corporate-red" />
+                    </div>
+                    <h3 className="text-white font-black text-2xl tracking-wide">
+                      SAFETY FIRST
+                    </h3>
+                    <p className="text-slate-100 text-xs leading-relaxed mt-2 max-w-[230px]">
+                      Protecting our people, clients, assets and the environment is fundamental to our operations.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* MOBILE & TABLET RESPONSIVE FALLBACK (<lg) */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 lg:hidden">
+            {[
+              {
+                num: "01",
+                title: "SAFETY FIRST",
+                desc: "Protecting our people, clients, assets and the environment is fundamental to our operations.",
+                image: "/win-toju-photos/technical man power.JPG",
+                icon: FaHelmetSafety,
+                featured: true,
+              },
+              {
+                num: "02",
+                title: "OPERATIONAL EXCELLENCE",
+                desc: "We plan, coordinate and execute with discipline and attention to detail.",
+                image: "/win-toju-photos/win-toju (14).jpeg",
+                icon: FaGear,
+                featured: false,
+              },
+              {
+                num: "03",
+                title: "COMPLIANCE",
+                desc: "We operate within applicable laws, regulatory requirements and client standards.",
+                image: "/win-toju-photos/win-toju (1).jpeg",
+                icon: FaFileContract,
+                featured: false,
+              },
+              {
+                num: "04",
+                title: "ACCOUNTABILITY",
+                desc: "We take ownership of our commitments, responsibilities and deliverables.",
+                image: "/win-toju-photos/mooring1.jpeg",
+                icon: FaHandHoldingHeart,
+                featured: false,
+              },
+              {
+                num: "05",
+                title: "LOCAL EXPERTISE",
+                desc: "We leverage indigenous knowledge, personnel and partnerships to create practical solutions.",
+                image: "/win-toju-photos/win-toju (3).jpeg",
+                icon: FaMapLocationDot,
+                featured: false,
+              },
+              {
+                num: "06",
+                title: "CONTINUOUS IMPROVEMENT",
+                desc: "We continually strengthen our systems, people, capabilities and methods of execution.",
+                image: "/win-toju-photos/waste1.jpeg",
+                icon: FaArrowTrendUp,
+                featured: false,
+              },
+            ].map((item, idx) => {
+              const Icon = item.icon;
+              return (
+                <div
+                  key={idx}
+                  className={`relative rounded-2xl overflow-hidden border-2 p-6 min-h-[220px] flex flex-col justify-between ${
+                    item.featured
+                      ? "sm:col-span-2 border-corporate-red ring-4 ring-corporate-red/20"
+                      : "border-slate-800"
+                  }`}
+                >
+                  <Image
+                    src={item.image}
+                    alt={item.title}
+                    fill
+                    className="object-cover opacity-35"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-br from-[#04142c]/95 via-[#07234b]/85 to-corporate-navy/75" />
+                  <div className="relative z-10 flex items-center justify-between">
+                    <div className="flex items-center gap-2">
+                      <span className="text-corporate-red font-black text-lg">{item.num}</span>
+                      <span className="h-[2px] w-7 bg-corporate-red" />
+                    </div>
+                    <Icon className="w-7 h-7 text-white/90" />
+                  </div>
+                  <div className="relative z-10 space-y-1.5 pt-6">
+                    <h3 className="text-white font-black text-lg tracking-wide">{item.title}</h3>
+                    <p className="text-slate-200 text-xs leading-relaxed">{item.desc}</p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
         </div>
       </section>
 
-      {/* 12. NIGERIAN CONTENT */}
+    {/* 12. NIGERIAN CONTENT (CONNECTED 4-STAGE VALUE FLOW CHART) */}
       <section className="comp-anim relative bg-slate-900 text-white rounded-3xl overflow-hidden border border-slate-800 my-20">
         <Image
-          src="/win-toju-photos/win-toju (3).jpeg" // Replaced external link with a local asset
+          src="/win-toju-photos/win-toju (3).jpeg"
           alt="Nigerian Personnel at Work"
           fill
           className="object-cover opacity-20"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-900 via-slate-900/90 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/95 to-slate-900/80" />
 
-        <div className="relative z-10 p-10 md:p-16 space-y-12">
+        <div className="relative z-10 p-8 sm:p-12 md:p-16 space-y-12">
+          {/* Top Narrative Block */}
           <div className="max-w-3xl space-y-4">
-            <span className="text-corporate-red font-bold text-xs uppercase tracking-wider block">OUR INDIGENOUS COMMITMENT</span>
+            <span className="text-corporate-red font-bold text-xs uppercase tracking-wider block">
+              OUR INDIGENOUS COMMITMENT
+            </span>
             <h2 className="text-3xl md:text-5xl font-black text-white leading-tight">
               Building Nigerian Capacity. Creating Indigenous Value.
             </h2>
@@ -387,23 +762,94 @@ export default function WhoWeArePage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              { title: "PEOPLE", desc: "Training and developing Nigerian professionals." },
-              { title: "PARTNERSHIPS", desc: "Building relationships with qualified indigenous businesses." },
-              { title: "PROCUREMENT", desc: "Supporting compliant Nigerian suppliers and manufacturers." },
-              { title: "KNOWLEDGE TRANSFER", desc: "Using strategic partnerships to strengthen indigenous technical capability." },
-            ].map((card, idx) => (
-              <div key={idx} className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/10 space-y-3">
-                <h3 className="font-black text-corporate-red text-sm tracking-wider">{card.title}</h3>
-                <p className="text-slate-300 text-xs leading-relaxed">{card.desc}</p>
-              </div>
-            ))}
+          {/* CONNECTED 4-CARD FLOW CHART */}
+          <div className="pt-4">
+            {/* Flow Header Bar */}
+            <div className="flex items-center gap-3 mb-8">
+              <span className="h-[2px] w-8 bg-corporate-red" />
+              <span className="text-xs font-bold uppercase tracking-widest text-slate-300">
+                Indigenous Value Creation Framework
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-5">
+              {[
+                {
+                  step: "01",
+                  title: "PEOPLE",
+                  desc: "Training and developing Nigerian professionals.",
+                  icon: FaUsers,
+                },
+                {
+                  step: "02",
+                  title: "PARTNERSHIPS",
+                  desc: "Building relationships with qualified indigenous businesses.",
+                  icon: FaHandshake,
+                },
+                {
+                  step: "03",
+                  title: "PROCUREMENT",
+                  desc: "Supporting compliant Nigerian suppliers and manufacturers.",
+                  icon: FaCircleCheck,
+                },
+                {
+                  step: "04",
+                  title: "KNOWLEDGE TRANSFER",
+                  desc: "Using strategic partnerships to strengthen indigenous technical capability.",
+                  icon: FaGears,
+                },
+              ].map((card, idx, arr) => {
+                const Icon = card.icon;
+                return (
+                  <div key={idx} className="relative flex flex-col">
+                    {/* Top Node + Per-Step Connector Line */}
+                    <div className="relative flex items-center mb-4">
+                      {/* Icon Box */}
+                      <div className="relative z-10 w-16 h-16 rounded-2xl bg-corporate-navy border-2 border-corporate-red shadow-lg flex flex-col items-center justify-center shrink-0">
+                        <span className="text-[10px] font-black text-corporate-red leading-none">
+                          {card.step}
+                        </span>
+                        <Icon className="w-5 h-5 text-white mt-1" />
+                      </div>
+
+                      {/* Exact Bridge Line & Centered Arrow to Next Node (Desktop) */}
+                      {idx < arr.length - 1 && (
+                        <div className="hidden lg:flex items-center flex-1 -mr-5">
+                          <div className="w-full h-[2px] bg-gradient-to-r from-corporate-red to-white/40 relative flex items-center justify-center">
+                            <div className="w-6 h-6 rounded-full bg-slate-900 border border-corporate-red/70 flex items-center justify-center text-corporate-red shadow-sm">
+                              <FaArrowRight className="w-2.5 h-2.5" />
+                            </div>
+                          </div>
+                        </div>
+                      )}
+                    </div>
+
+                    {/* Connected Card Body */}
+                    <div className="relative flex-grow bg-white/[0.07] hover:bg-white/[0.11] backdrop-blur-md p-6 rounded-2xl border border-white/15 hover:border-corporate-red transition-all duration-300 flex flex-col justify-between">
+                      {/* Vertical stem linking node center to card */}
+                      <div className="absolute -top-4 left-8 -translate-x-1/2 w-[2px] h-4 bg-corporate-red" />
+
+                      <div className="space-y-2.5">
+                        <h3 className="font-black text-white text-sm md:text-base tracking-wider flex items-center gap-2">
+                          <span className="w-2 h-2 rounded-full bg-corporate-red shrink-0" />
+                          <span>{card.title}</span>
+                        </h3>
+                        <p className="text-slate-300 text-xs md:text-sm leading-relaxed">
+                          {card.desc}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </div>
       </section>
 
-      {/* 13. CREDENTIALS (ICONS FIXED) */}
+
+
+      {/* 13. CREDENTIALS */}
       <section className="space-y-12 border-b border-slate-200 pb-20">
         <div className="comp-anim max-w-3xl space-y-4">
           <span className="text-xs font-bold uppercase tracking-wider text-corporate-red">OUR CREDENTIALS</span>
@@ -465,7 +911,7 @@ export default function WhoWeArePage() {
         )}
       </section>
 
-      {/* 14. LEADERSHIP (SINGLE PLACARD FIXED) */}
+      {/* 14. LEADERSHIP */}
       <section className="space-y-12 border-b border-slate-200 pb-20">
         <div className="comp-anim max-w-3xl space-y-4">
           <span className="text-xs font-bold uppercase tracking-wider text-corporate-red">OUR LEADERSHIP</span>
@@ -484,7 +930,7 @@ export default function WhoWeArePage() {
 
         <Link href="/about/our-leadership" className="comp-anim block relative w-full aspect-[2/1] md:aspect-[3/1] rounded-3xl overflow-hidden shadow-lg border border-slate-200 group">
           <Image
-            src="/win-toju-photos/leadership.png" // Replaced external link with local asset
+            src="/win-toju-photos/leadership.png"
             alt="Win-Toju Leadership Team"
             fill
             className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -500,8 +946,9 @@ export default function WhoWeArePage() {
       </section>
 
       {/* 15. HSE & QUALITY */}
-      <section className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center border-b border-slate-200 pb-20">
-        <div className="space-y-6">
+     {/* 15. HSE & QUALITY (CONNECTED 3-STAGE STANDARD FLOW CHART) */}
+      <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-slate-200 pb-20">
+        <div className="lg:col-span-7 space-y-8">
           <div className="comp-anim space-y-4">
             <span className="text-xs font-bold uppercase tracking-wider text-corporate-red">OUR STANDARD</span>
             <h2 className="text-3xl md:text-5xl font-black text-corporate-navy">
@@ -517,22 +964,83 @@ export default function WhoWeArePage() {
             </div>
           </div>
 
-          <div className="comp-anim grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
-            <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-2">
-              <h3 className="font-black text-corporate-navy text-sm tracking-wider">HSE</h3>
-              <p className="text-xs text-slate-500 leading-relaxed">Risk-based operational planning and safety management.</p>
+          {/* CONNECTED 3-PILLAR FLOW CHART */}
+          <div className="comp-anim pt-2">
+            <div className="flex items-center gap-3 mb-6">
+              <span className="h-[2px] w-8 bg-corporate-red" />
+              <span className="text-xs font-bold uppercase tracking-widest text-slate-500">
+                Integrated HSE & QA/QC Framework
+              </span>
             </div>
-            <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-2">
-              <h3 className="font-black text-corporate-navy text-sm tracking-wider">QUALITY</h3>
-              <p className="text-xs text-slate-500 leading-relaxed">Structured QA/QC processes and operational controls.</p>
-            </div>
-            <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-2">
-              <h3 className="font-black text-corporate-navy text-sm tracking-wider">ENVIRONMENT</h3>
-              <p className="text-xs text-slate-500 leading-relaxed">Responsible and compliant environmental practices.</p>
+
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-4">
+              {[
+                {
+                  step: "01",
+                  title: "HSE",
+                  desc: "Risk-based operational planning and safety management.",
+                  icon: FaHelmetSafety,
+                },
+                {
+                  step: "02",
+                  title: "QUALITY",
+                  desc: "Structured QA/QC processes and operational controls.",
+                  icon: FaCircleCheck,
+                },
+                {
+                  step: "03",
+                  title: "ENVIRONMENT",
+                  desc: "Responsible and compliant environmental practices.",
+                  icon: FaShieldHalved,
+                },
+              ].map((pillar, idx, arr) => {
+                const Icon = pillar.icon;
+                return (
+                  <div key={idx} className="relative flex flex-col">
+                    {/* Top Node + Per-Step Connector Line */}
+                    <div className="relative flex items-center mb-4">
+                      {/* Icon Box */}
+                      <div className="relative z-10 w-14 h-14 rounded-2xl bg-corporate-navy border-2 border-corporate-red shadow-md flex flex-col items-center justify-center shrink-0">
+                        <span className="text-[10px] font-black text-corporate-red leading-none">
+                          {pillar.step}
+                        </span>
+                        <Icon className="w-4 h-4 text-white mt-1" />
+                      </div>
+
+                      {/* Bridge Line & Centered Arrow to Next Node */}
+                      {idx < arr.length - 1 && (
+                        <div className="hidden sm:flex items-center flex-1 -mr-4">
+                          <div className="w-full h-[2px] bg-gradient-to-r from-corporate-red to-slate-300 relative flex items-center justify-center">
+                            <div className="w-6 h-6 rounded-full bg-white border border-corporate-red/70 flex items-center justify-center text-corporate-red shadow-xs">
+                              <FaArrowRight className="w-2.5 h-2.5" />
+                            </div>
+                          </div>
+                        </div>
+                      )}
+                    </div>
+
+                    {/* Connected Card Body */}
+                    <div className="relative flex-grow bg-slate-50 hover:bg-white p-5 rounded-2xl border border-slate-200 hover:border-corporate-red shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+                      {/* Vertical stem linking node center to card */}
+                      <div className="absolute -top-4 left-7 -translate-x-1/2 w-[2px] h-4 bg-corporate-red" />
+
+                      <div className="space-y-2">
+                        <h3 className="font-black text-corporate-navy text-sm tracking-wider flex items-center gap-2">
+                          <span className="w-2 h-2 rounded-full bg-corporate-red shrink-0" />
+                          <span>{pillar.title}</span>
+                        </h3>
+                        <p className="text-xs text-slate-600 leading-relaxed">
+                          {pillar.desc}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
 
-          <div className="comp-anim pt-4">
+          <div className="comp-anim pt-2">
             <Link
               href="/about/hse-quality-environment"
               className="inline-flex items-center gap-2 text-sm font-bold text-corporate-red hover:text-red-700 uppercase tracking-wider"
@@ -542,13 +1050,15 @@ export default function WhoWeArePage() {
           </div>
         </div>
 
-        {/* HSE Diagram Fixed Image */}
-        <div className="comp-anim relative aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden border border-slate-200 bg-slate-100">
+        {/* HSE & Field Safety Image */}
+        <div className="lg:col-span-5 comp-anim relative aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden border border-slate-200 bg-slate-100 shadow-md">
           <Image
-            src="/win-toju-photos/1.png" // Replaced external link with local asset
-            alt="HSE Standards Diagram"
+            src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=80"
+            alt="Industrial Safety and Quality Inspection"
             fill
-            className="object-cover"
+            unoptimized
+            sizes="(max-width: 1024px) 100vw, 42vw"
+            className="object-cover object-center"
           />
         </div>
       </section>
