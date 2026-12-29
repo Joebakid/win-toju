@@ -17,7 +17,7 @@ export const teamMembers: TeamMember[] = [
     role: "Chief Executive Officer",
     linkedIn: "https://www.linkedin.com/in/godwin-ogbaro-845a29a0/",
     image: "/win-toju-photos/1.jpeg",
-    summary: "Provides executive leadership and strategic direction with over 30 years of field experience in marine logistics and offshore asset management.",
+    summary: "Provides executive leadership and strategic direction for win-toju, with professional experience spanning engineering, oilfield logistice, marine operation and offshore asset management.",
     fullProfile: (
       <div className="space-y-6 text-corporate-slate text-lg leading-relaxed">
         <h2 className="text-2xl md:text-3xl font-black text-corporate-navy mb-4 leading-tight">
