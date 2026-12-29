@@ -1,114 +1,62 @@
 "use client";
 
-import { useEffect, useRef, use } from "react";
-import Image from "next/image";
-import Link from "next/link";
+// app/operations/[slug]/page.tsx
+import { use } from "react";
 import { notFound } from "next/navigation";
-import { FaArrowLeft } from "react-icons/fa";
-import gsap from "gsap";
+import PageLayout from "../../components/layout/PageLayout-aboutus";
 import { operationsData } from "../../lib/operationsData";
 
-// ❌ REMOVED Navbar AND Footer imports. The layout.tsx handles them globally!
+// Short names keep the breadcrumb bar small on phones
+const shortNames: Record<string, string> = {
+  "labour-supply": "Manpower",
+  "marine-logistics": "Marine",
+  "specialized-transportation": "Heavy-Lift",
+  "general-contracting": "Contracting",
+  "onshore-waste-management": "Onshore Waste",
+  "offshore-waste-management": "Offshore Waste",
+};
 
 interface OperationProps {
   params: Promise<{ slug: string }>;
 }
 
 export default function OperationPage({ params }: OperationProps) {
-  const pageRef = useRef<HTMLDivElement>(null);
-  
-  const resolvedParams = use(params);
-  const operation = operationsData.find((op) => op.slug === resolvedParams.slug);
+  const { slug } = use(params);
+  const operation = operationsData.find((op) => op.slug === slug);
 
   if (!operation) {
     notFound();
   }
 
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      gsap.from(".hero-anim", { 
-        y: 30, 
-        opacity: 0, 
-        duration: 0.8, 
-        stagger: 0.15, 
-        ease: "power3.out" 
-      });
-      
-      gsap.from(".content-anim", { 
-        y: 40, 
-        opacity: 0, 
-        duration: 0.8, 
-        ease: "power3.out", 
-        delay: 0.4 
-      });
-    }, pageRef);
-
-    return () => ctx.revert();
-  }, []);
-
   return (
-    <div ref={pageRef} className="bg-corporate-cream pb-16 md:pb-24">
-      
-      {/* HERO SECTION */}
-      {/* Adjusted pt-16 to sit comfortably under the global layout Navbar */}
-      <section className="relative w-full min-h-[60vh] md:min-h-[65vh] flex flex-col items-center justify-center pt-16 pb-28 md:pb-32 px-4">
-        
-        {/* Background Image & Overlay */}
-        <div className="absolute inset-0 z-0 bg-corporate-navy">
-          <Image
-            src={operation.heroImage}
-            alt={operation.title}
-            fill
-            quality={100}
-            sizes="100vw"
-            className="object-cover object-center" 
-            priority
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/70 to-black/90" /> 
-        </div>
-
-        {/* Hero Text Content */}
-        <div className="relative z-10 text-center flex flex-col items-center w-full max-w-5xl mt-4 md:mt-6">
-          
-          <div className="hero-anim bg-black/50 backdrop-blur-md px-4 py-3 rounded-2xl md:rounded-full border border-white/15 text-gray-300 text-xs sm:text-sm md:text-base font-semibold mb-6 flex flex-wrap items-center justify-center gap-1.5 md:gap-2 tracking-wide shadow-xl max-w-full">
-            <Link href="/" className="hover:text-white transition-colors">Home</Link>
-            <span className="text-gray-500">/</span>
-            <span className="text-gray-400">Operations</span>
-            <span className="text-gray-500">/</span>
-            <span className="text-[#38bdf8] text-center font-bold">{operation.title}</span>
-          </div>
-
-          <h1 
-            className="hero-anim text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white tracking-tight drop-shadow-2xl mb-4 px-2 leading-tight" 
-            style={{ fontFamily: 'var(--font-montserrat), system-ui, sans-serif' }}
-          >
-            {operation.title}
-          </h1>
-          
-          <h2 className="hero-anim text-sm sm:text-base md:text-xl font-semibold text-gray-300 drop-shadow-lg tracking-wide max-w-3xl mx-auto px-2 leading-relaxed">
-            {operation.subtitle}
-          </h2>
-        </div>
-      </section>
-
-      {/* CONTENT SECTION */}
-      <section className="content-anim max-w-5xl mx-auto px-4 sm:px-6 md:px-12 -mt-16 relative z-20">
-        <div className="bg-white rounded-2xl shadow-2xl p-6 sm:p-8 md:p-12 border-t-8 border-corporate-red">
-          
-          <Link 
-            href="/#services" 
-            className="inline-flex items-center gap-2 text-corporate-slate hover:text-corporate-red font-bold mb-8 transition-colors text-sm sm:text-base uppercase tracking-wider"
-          >
-            <FaArrowLeft /> All Operations
-          </Link>
-          
-          <div className="prose prose-lg max-w-none">
-            {operation.content}
-          </div>
-
-        </div>
-      </section>
-
-    </div>
+    <PageLayout
+      key={operation.slug}
+      hero={{
+        prefix: "OUR OPERATIONS",
+        slides: [{ image: operation.heroImage, headline: operation.title, sub: "" }],
+        description: operation.subtitle,
+        breadcrumbs: [
+          { label: "Home", href: "/" },
+          { label: "Operations", href: "/operations" },
+          { label: shortNames[operation.slug] ?? operation.title },
+        ],
+        buttons: [
+          { label: "All Operations", href: "/operations", variant: "primary" },
+          { label: "Contact Us", href: "/contact", variant: "secondary" },
+        ],
+      }}
+      cta={{
+        prefix: "Built for the Demands of Industry.",
+        headline: "Let's Build the Next Operation Together.",
+        paragraphs: ["Indigenous knowledge, professional expertise and disciplined execution for your next project."],
+        signature: { company: "Win-Toju System Enterprise Limited.", tag: "Indigenous capability. Professional execution. Industrial confidence." },
+        buttons: [
+          { label: "Explore Our Services", href: "/operations", variant: "primary" },
+          { label: "Request a Consultation", href: "/contact", variant: "secondary" },
+        ],
+      }}
+    >
+      {operation.content}
+    </PageLayout>
   );
 }

@@ -20,7 +20,7 @@ export const operationsData: Operation[] = [
     slug: "labour-supply",
     title: "Technical Manpower & Labour Supply",
     subtitle: "Deploying Certified, Highly Skilled Marine & Oilfield Personnel Engineered for Offshore Safety, Field Integrity, and Operational Excellence.",
-    heroImage: "https://ik.imagekit.io/luvrld8r9/win-toju-photo/technical%20man%20power.JPG",
+    heroImage: "/win-toju-photos/technical man power.JPG",
     content: <LabourSupplyContent />,
   },
   {
